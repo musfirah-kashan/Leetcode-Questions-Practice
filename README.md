@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0401-binary-watch) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1486-xor-operation-in-an-array](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1486-xor-operation-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2351-first-letter-to-appear-twice) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0046-permutations) |
+| [0401-binary-watch](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0401-binary-watch) |
 ## Design
 |  |
 | ------- |
