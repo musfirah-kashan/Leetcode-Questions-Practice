@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3136-valid-word](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3136-valid-word) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3248-snake-in-matrix](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3248-snake-in-matrix) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Hash Table
 |  |
 | ------- |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1512-number-of-good-pairs) |
 | [1833-maximum-ice-cream-bars](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1833-maximum-ice-cream-bars) |
 | [2351-first-letter-to-appear-twice](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2351-first-letter-to-appear-twice) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Z Algorithm
 |  |
 | ------- |
