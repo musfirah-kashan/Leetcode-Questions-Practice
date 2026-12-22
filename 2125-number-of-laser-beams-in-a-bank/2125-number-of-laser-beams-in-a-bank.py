@@ -8,7 +8,4 @@ class Solution:
         total_beams=0
         for i in range(1,len(total)):
             total_beams+=total[i-1]*total[i]
-        return total_beams    
-
-
-        
+        return total_beams   
