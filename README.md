@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1332-remove-palindromic-subsequences](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1332-remove-palindromic-subsequences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2367-number-of-arithmetic-triplets](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 ## String
 |  |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1640-check-array-formation-through-concatenation](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/1640-check-array-formation-through-concatenation) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2351-first-letter-to-appear-twice) |
+| [2367-number-of-arithmetic-triplets](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
+| [2367-number-of-arithmetic-triplets](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2643-row-with-maximum-ones](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2643-row-with-maximum-ones) |
@@ -460,4 +463,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/3024-type-of-triangle) |
+## Enumeration
+|  |
+| ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/musfirah-kashan/Leetcode-Questions-Practice/tree/master/2367-number-of-arithmetic-triplets) |
 <!---LeetCode Topics End-->
